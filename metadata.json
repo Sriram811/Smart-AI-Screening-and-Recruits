@@ -1,0 +1,6 @@
+{
+  "name": "Smart Interview Management System",
+  "description": "Enterprise-grade smart recruitment and interview management platform featuring AI resume screening, candidate ranking, and automated evaluations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

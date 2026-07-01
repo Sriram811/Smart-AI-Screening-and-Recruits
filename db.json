@@ -1,0 +1,287 @@
+{
+  "users": [
+    {
+      "id": "user_admin",
+      "name": "SmartRecruits@123",
+      "email": "SmartRecruits@123",
+      "passwordHash": "7676aaafb027c825bd9abab78b234070e702752f625b752e55e55b48e607e358",
+      "role": "ADMIN",
+      "departmentId": "dept_4"
+    },
+    {
+      "id": "user_hr",
+      "name": "Hendry Robinson",
+      "email": "hr@company.com",
+      "passwordHash": "070a3b5e8d4bd5c46acccb91c9c54614c0cd649e78c4c4719e3a64270bae5ddf",
+      "role": "HR",
+      "departmentId": "dept_4"
+    },
+    {
+      "id": "user_interviewer_1",
+      "name": "Dr. Evelyn Foster",
+      "email": "interviewer@company.com",
+      "passwordHash": "3ac40463b419a7de590185c7121f0bfbe411d6168699e8014f521b050b1d6653",
+      "role": "INTERVIEWER",
+      "departmentId": "dept_1"
+    },
+    {
+      "id": "user_interviewer_2",
+      "name": "Kenji Sato",
+      "email": "kenji@company.com",
+      "passwordHash": "3ac40463b419a7de590185c7121f0bfbe411d6168699e8014f521b050b1d6653",
+      "role": "INTERVIEWER",
+      "departmentId": "dept_1"
+    },
+    {
+      "id": "user_candidate",
+      "name": "Alex Rivera",
+      "email": "candidate@company.com",
+      "passwordHash": "30221dc2c4d68e5176227aef23168dccefafdab3e2e86d5ad7a9a549f628ed23",
+      "role": "CANDIDATE"
+    },
+    {
+      "id": "user_1782913577873",
+      "name": "SRIRAM T",
+      "email": "SRIRAMU26318@GMAIL.COM",
+      "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "role": "INTERVIEWER",
+      "departmentId": "dept_1"
+    }
+  ],
+  "departments": [
+    {
+      "id": "dept_1",
+      "name": "Engineering",
+      "code": "ENG"
+    },
+    {
+      "id": "dept_2",
+      "name": "Product Management",
+      "code": "PM"
+    },
+    {
+      "id": "dept_3",
+      "name": "Design",
+      "code": "DSN"
+    },
+    {
+      "id": "dept_4",
+      "name": "Human Resources",
+      "code": "HR"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job_1",
+      "title": "Senior Full Stack Developer (Java & React)",
+      "departmentId": "dept_1",
+      "requiredSkills": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "MySQL",
+        "AWS"
+      ],
+      "experienceYears": 5,
+      "salaryRange": "$120,000 - $150,000",
+      "openings": 3,
+      "description": "We are seeking a Senior Full Stack Engineer to lead our enterprise portal redesign. You will work on robust Java REST APIs and craft beautiful, fluid React interfaces.",
+      "deadline": "2026-08-15",
+      "status": "OPEN"
+    },
+    {
+      "id": "job_2",
+      "title": "Product Manager - AI Platform",
+      "departmentId": "dept_2",
+      "requiredSkills": [
+        "Product Strategy",
+        "LLMs",
+        "Agile",
+        "Product Analytics",
+        "SQL"
+      ],
+      "experienceYears": 4,
+      "salaryRange": "$130,000 - $160,000",
+      "openings": 1,
+      "description": "Lead the vision and deployment of AI-powered features for our main customer success applications. Collaborate closely with engineering and design.",
+      "deadline": "2026-07-30",
+      "status": "OPEN"
+    },
+    {
+      "id": "job_3",
+      "title": "UX/UI Designer",
+      "departmentId": "dept_3",
+      "requiredSkills": [
+        "Figma",
+        "Prototyping",
+        "User Research",
+        "Design Systems",
+        "CSS"
+      ],
+      "experienceYears": 3,
+      "salaryRange": "$90,000 - $115,000",
+      "openings": 2,
+      "description": "Shape the aesthetic and usability of our modern B2B SaaS dashboard systems. Work on glassmorphic UI components, design sheets, and accessible micro-interactions.",
+      "deadline": "2026-08-01",
+      "status": "OPEN"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "cand_1",
+      "name": "Alex Rivera",
+      "email": "candidate@company.com",
+      "phone": "+1 (555) 019-2834",
+      "degree": "B.S. in Computer Science",
+      "experienceYears": 4,
+      "skills": [
+        "Java",
+        "React",
+        "MySQL",
+        "Docker",
+        "TypeScript"
+      ],
+      "certifications": [
+        "AWS Certified Developer",
+        "Oracle Certified Professional Java SE"
+      ],
+      "resumeFilename": "alex_rivera_resume.pdf",
+      "resumeText": "Alex Rivera is a competent programmer with 4 years of solid building experience. Proven record in writing Spring Boot microservices, building full-stack web dashboards in React, and using MySQL for data structures.",
+      "status": "REJECTED"
+    },
+    {
+      "id": "cand_2",
+      "name": "Samantha Chen",
+      "email": "samantha.chen@gmail.com",
+      "phone": "+1 (555) 043-9821",
+      "degree": "M.S. in Software Engineering",
+      "experienceYears": 6,
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "AWS",
+        "PostgreSQL",
+        "Kubernetes"
+      ],
+      "certifications": [
+        "AWS Certified Solutions Architect"
+      ],
+      "resumeFilename": "samantha_chen_cv.pdf",
+      "resumeText": "Passionate Backend Engineer specializing in cloud infrastructures and resilient service APIs. Extensive Java and Spring Boot experience, running live workloads on AWS via Kubernetes.",
+      "status": "SELECTED"
+    },
+    {
+      "id": "cand_3",
+      "name": "Marcus Brodsky",
+      "email": "m.brodsky@outlook.com",
+      "phone": "+1 (555) 078-4567",
+      "degree": "B.A. in Visual Arts",
+      "experienceYears": 2,
+      "skills": [
+        "Figma",
+        "CSS",
+        "Illustrator",
+        "HTML"
+      ],
+      "certifications": [],
+      "resumeFilename": "marcus_design_portfolio.pdf",
+      "resumeText": "Visual communicator transitioning into high-fidelity product designs. Talented with typography, space balancing, Figma prototyping, and custom illustration assets.",
+      "status": "NEW"
+    }
+  ],
+  "applications": [
+    {
+      "id": "app_1",
+      "candidateId": "cand_1",
+      "jobId": "job_1",
+      "appliedDate": "2026-06-25",
+      "status": "REJECTED",
+      "matchingScore": 80,
+      "missingSkills": [
+        "Spring Boot",
+        "AWS"
+      ],
+      "recommendation": "Highly Recommended. Strong foundational skills in Java and React, although Spring Boot direct experience is minimal. Very suitable for technical round.",
+      "summary": "Alex Rivera possesses strong front-end (React, TypeScript) and database skills (MySQL) with backend capabilities. Lacks AWS-native experience."
+    },
+    {
+      "id": "app_2",
+      "candidateId": "cand_2",
+      "jobId": "job_1",
+      "appliedDate": "2026-06-22",
+      "status": "SELECTED",
+      "matchingScore": 100,
+      "missingSkills": [],
+      "recommendation": "Perfect fit. High proficiency in all targeted technologies, including microservices (Spring Boot) and cloud configurations (AWS).",
+      "summary": "Samantha Chen is an outstanding senior candidate showing stellar alignment with our standard engineering requirements."
+    },
+    {
+      "id": "app_3",
+      "candidateId": "cand_3",
+      "jobId": "job_3",
+      "appliedDate": "2026-06-28",
+      "status": "NEW",
+      "matchingScore": 60,
+      "missingSkills": [
+        "Prototyping",
+        "User Research",
+        "Design Systems"
+      ],
+      "recommendation": "Borderline. Demonstrates artistic talent but lacks commercial UI systems or detailed research methods.",
+      "summary": "Marcus Brodsky has strong raw aesthetic skills but is relatively junior for the UX expectations."
+    }
+  ],
+  "interviews": [
+    {
+      "id": "int_1",
+      "applicationId": "app_1",
+      "candidateId": "cand_1",
+      "interviewerId": "user_interviewer_1",
+      "round": "TECHNICAL",
+      "date": "2026-07-02",
+      "time": "14:00",
+      "meetingLink": "https://meet.google.com/abc-defg-hij",
+      "status": "COMPLETED"
+    }
+  ],
+  "feedbacks": [
+    {
+      "interviewId": "int_1",
+      "technicalSkill": 4,
+      "communication": 4,
+      "problemSolving": 4,
+      "teamwork": 4,
+      "confidence": 4,
+      "status": "REJECTED",
+      "comments": "NA",
+      "id": "fb_1782913653329",
+      "overallScore": 4,
+      "rating": 4,
+      "createdAt": "2026-07-01T13:47:33.329Z"
+    }
+  ],
+  "offers": [],
+  "notifications": [
+    {
+      "id": "not_1",
+      "userId": "user_hr",
+      "message": "New application received from Marcus Brodsky for UX/UI Designer",
+      "isRead": false,
+      "createdAt": "2026-06-28T10:00:00.000Z"
+    },
+    {
+      "id": "not_2",
+      "userId": "user_interviewer_1",
+      "message": "You have been assigned a Technical Interview with Alex Rivera on 2026-07-02",
+      "isRead": false,
+      "createdAt": "2026-06-29T09:00:00.000Z"
+    },
+    {
+      "id": "not_1782913653330_hr_user_hr",
+      "userId": "user_hr",
+      "message": "Evaluation submitted for candidate in TECHNICAL round. Overall Score: 4/5. Outcome: REJECTED",
+      "isRead": false,
+      "createdAt": "2026-07-01T13:47:33.330Z"
+    }
+  ]
+}
